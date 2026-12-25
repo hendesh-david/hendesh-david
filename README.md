@@ -31,5 +31,5 @@ Cybersecurity practitioner focused on how systems are built, hardened, monitored
 ### Connect
 
 * **GitHub:** [github.com/hendesh-david](https://github.com/hendesh-david)
-* **LinkedIn:** [Add URL]
-* **Email:** [Add email]
+* **LinkedIn:** 
+* **Email:**
