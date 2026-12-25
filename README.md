@@ -8,28 +8,26 @@ Cybersecurity practitioner focused on how systems are built, hardened, monitored
 
 ### Core Stack
 
-* **Auditing & Databases:** IT General Controls (ITGC), RBAC & Access Reviews, Audit Logging, PostgreSQL, MySQL
-* **Infrastructure & Containers:** Kubernetes, Linux, Docker, Proxmox, Windows Server, Active Directory
-* **Security Operations & DFIR:** Splunk, Velociraptor, MITRE CALDERA, Log Analysis, Incident Investigation
-* **Automation & Tooling:** Git, GitHub Actions, Ansible, Bash, Python
+- **Auditing & Databases:** IT General Controls (ITGC), RBAC & Access Reviews, Audit Logging, MySQL, PostgreSQL
+- **Infrastructure & Containers:** Kubernetes, Linux, Docker, Proxmox, Windows Server, Active Directory
+- **Security Operations & DFIR:** Splunk, Velociraptor, MITRE CALDERA, Log Analysis, Incident Investigation
+- **Automation & Tooling:** Git, GitHub Actions, Ansible, Bash, Python
 
 ---
 
 ### Featured Work
 
-* **[database-security-audit-lab](https://github.com/hendesh-david/database-security-audit-lab)** — Reproducible database auditing environment covering RBAC and privilege reviews, segregation of duties, orphaned account detection, binary/audit log forensics, and formal remediation reporting.
+- **[meridian-mysql-audit-lab](https://github.com/hendesh-david/meridian-mysql-audit-lab)** — Dockerized MySQL 8.4 database audit training lab with synthetic enterprise data, client governance documentation, and 40 hands-on challenges covering access control, stored-object security, financial integrity, and log/recovery forensics.
 
 ---
 
 ### Certification Track
 
-* Certified Information Systems Auditor (CISA)
-* Certified Kubernetes Administrator (CKA)
+- Certified Information Systems Auditor (CISA)
+- Certified Kubernetes Administrator (CKA)
 
 ---
 
 ### Connect
 
-* **GitHub:** [github.com/hendesh-david](https://github.com/hendesh-david)
-* **LinkedIn:** 
-* **Email:**
+- **GitHub:** [github.com/hendesh-david](https://github.com/hendesh-david)
